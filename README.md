@@ -1,100 +1,81 @@
-
 <div align="center">
 
-# PDX122
+# Nyc / Noncera
 
-`PDX@github:~$ whoami`
+`nyc@noncera:~$ whoami`
 
-**Developer · Infrastructure · Minecraft · Open Source**
+**Software Engineering · Machine Learning · Infrastructure**
 
-`(●__●)`
+Building things from scratch.
+
+[![Noncera](https://img.shields.io/badge/Noncera-Website-181717?style=flat-square)](https://noncera.lol)
+[![GitHub](https://img.shields.io/badge/GitHub-PDX122-181717?style=flat-square&logo=github)](https://github.com/PDX122)
 
 </div>
 
 ---
 
-## `PDX@github:~$ cat about.txt`
+## `cat about.txt`
 
-I build infrastructure, developer tools, and Minecraft software.
+I'm Nyc, an independent developer working across machine learning,
+game engines, infrastructure, and developer tooling.
 
-Currently building **Kraftify** — an everything hosting platform focused on infrastructure, web hosting, game hosting, and AI.
+I run **Noncera**, an independent software and AI research initiative
+focused on building practical technology from the ground up.
 
-Previously worked on **OSLC.js** and various Minecraft projects.
+I particularly enjoy building things that probably shouldn't
+need to be built from scratch.
 
----
+## `ls projects/`
 
-## `PDX@github:~$ ls projects/`
+| Project | Description |
+| :--- | :--- |
+| **Noncera** | Independent software and AI research. |
+| **Obscura** | Custom image moderation architecture built in Rust. |
+| **Flashback Actors** | Advanced Minecraft cinematography and production tooling. |
+| **Meridian** | Custom game engine written in Rust. |
+| **Kraftify** | Infrastructure and hosting platform. |
+| **HyperGravel** | Minecraft networking infrastructure. |
 
-```text
-projects/
-├── Kraftify/
-│   ├── infrastructure
-│   ├── web-hosting
-│   ├── game-hosting
-│   ├── ai
-│   └── developer-tools
-│
-└── HyperGravel/
-    ├── minecraft-proxy
-    ├── routing
-    ├── protocol-handling
-    └── network-infrastructure
-````
+## `cat stack.txt`
 
-### `PDX@github:~$ cat Kraftify`
+![Rust](https://img.shields.io/badge/Rust-181717?style=flat-square&logo=rust&logoColor=white)
+![Java](https://img.shields.io/badge/Java-181717?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-181717?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-181717?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=white)
 
-**Kraftify** — Everything hosting platform.
+## `cat interests.txt`
 
-[github.com/KraftifyFOSS](https://github.com/KraftifyFOSS)
+- Neural network architecture and applied machine learning
+- Low-level software and performance engineering
+- Graphics, simulation and game engines
+- Privacy-focused infrastructure
+- Security research and open-source software
 
-### `PDX@github:~$ cat HyperGravel`
+## `github --info`
 
-**HyperGravel** — High-performance Minecraft networking infrastructure.
+[![Repositories](https://img.shields.io/badge/Repositories-View-181717?style=flat-square&logo=github)](https://github.com/PDX122?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/PDX122?style=flat-square&logo=github)](https://github.com/PDX122?tab=followers)
+[![Stars](https://img.shields.io/github/stars/PDX122?style=flat-square&logo=github)](https://github.com/PDX122?tab=stars)
 
-[HyperGravel-Edge](https://github.com/KraftifyFOSS/Hypergravel-Edge)
-
----
-
-## `PDX@github:~$ cat tech-stack`
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-181717?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-181717?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=for-the-badge\&logo=javascript\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=for-the-badge\&logo=typescript\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-181717?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-181717?style=for-the-badge\&logo=css3\&logoColor=white)
-
-**Infrastructure & Tools**
-
-![Linux](https://img.shields.io/badge/Linux-181717?style=for-the-badge\&logo=linux\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-181717?style=for-the-badge\&logo=docker\&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-181717?style=for-the-badge\&logo=gradle\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-
----
-
-## `PDX@github:~$ github --info`
-
-[![Repositories](https://img.shields.io/badge/Repositories-View-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/PDX122?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/PDX122?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/PDX122?tab=followers)
-[![Stars](https://img.shields.io/github/stars/PDX122?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/PDX122?tab=stars)
-
----
-
-## `PDX@github:~$ links`
+## `links`
 
 ```text
-Kraftify     -> https://github.com/KraftifyFOSS
-Portfolio    -> https://placement.lol/
+Noncera      https://noncera.lol
+Obscura      https://noncera.lol/obscura
+Kraftify     https://kraftify.net
 ```
 
 ---
 
 <div align="center">
 
-`PDX@github:~$ _`
+**Build independently. Question everything.**
 
-**(●__●)**
+`nyc@noncera:~$ _`
+
+</div>
